@@ -1,0 +1,56 @@
+/* GENEL ARKA PLAN (tam ekran resim) */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: url('img/okul.jpeg') no-repeat center center fixed;
+    background-size: cover;
+}
+
+/* LOGIN BOX (saydam efekt) */
+.login-box {
+    width: 350px;
+    margin: 12vh auto;
+    padding: 25px;
+
+    background: rgba(255, 255, 255, 0.15); /* saydamlık */
+    backdrop-filter: blur(12px); /* arka planı bulanıklaştırır (cam efekti) */
+
+    border-radius: 14px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.3);
+    text-align: center;
+    border: 1px solid rgba(255,255,255,0.3);
+}
+
+.login-box h2 {
+    margin-bottom: 20px;
+    color: #fff; /* beyaz daha iyi görünür */
+    text-shadow: 0 1px 3px rgba(0,0,0,0.6);
+}
+
+.login-box input {
+    width: 100%;
+    padding: 12px;
+    margin-top: 12px;
+    border: none;
+    border-radius: 8px;
+    outline: none;
+}
+
+.login-box button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 18px;
+    background: rgba(0,102,255,0.9);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    backdrop-filter: blur(4px);
+}
+
+#login-message {
+    margin-top: 12px;
+    color: #ffdddd;
+    font-weight: bold;
+}
